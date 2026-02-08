@@ -1,6 +1,6 @@
 {
   "name": "phaser",
-  "version": "1.0.0-alpha1",
+  "version": "1.0.0-alpha2",
   "description": "Flappy Bird style game using Phaser",
   "main": "index.js",
   "scripts": {
@@ -16,6 +16,7 @@
     "phaser": "^3.90.0"
   },
   "devDependencies": {
+    "sass": "^1.70.0",
     "typescript": "^5.0.0",
     "vite": "^5.0.0"
   }
